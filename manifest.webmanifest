@@ -1,23 +1,39 @@
 {
-  "name": "Abarrotes La Esquina",
-  "short_name": "Abarrotes",
+  "id": "./",
+  "name": "Depósito, Abarrotes y Bebidas 3H",
+  "short_name": "Abarrotes 3H",
   "description": "Marketplace de abarrotes con carrito y pedidos por WhatsApp",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f9fafb",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
   "theme_color": "#059669",
   "lang": "es-MX",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
